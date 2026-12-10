@@ -1,106 +1,133 @@
 {
-  "model": "Inkling 2 Mini",
-  "model_id": "thinkingmachines/Inkling-2-Mini",
-  "provider": "Thinking Machines Lab",
-  "release_date": "2026-11-20",
-  "architecture": "multimodal looped transformer with sparse Mixture-of-Experts",
-  "parameters_total_b": 26.4,
-  "parameters_active_b": 3.4,
-  "effective_active_parameters_per_token_b": 5.4,
-  "native_weight_format": [
-    "NVFP4",
-    "MXFP8"
-  ],
-  "native_checkpoint_size_gb_approx": 20,
-  "target_hardware": "NVIDIA RTX 5070 12 GB",
-  "target_hardware_measurement_status": "not_run",
-  "quantization_for_target_hardware": null,
-  "source_model_card": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-  "source_announcement": "https://thinkingmachines.ai/news/inkling-2-mini/",
-  "benchmark_results": [
+  "schema_version": "2.0",
+  "model": {
+    "id": "thinkingmachines/Inkling-2-Mini",
+    "name": "Inkling 2 Mini",
+    "provider": "Thinking Machines Lab, Inc.",
+    "release_date": "2026-11-20",
+    "architecture": "24-layer decoder-only looped transformer with sparse Mixture-of-Experts feed-forward layers",
+    "parameters_total_b": 26.4,
+    "parameters_active_b": 5.4,
+    "parameters_active_single_pass_b": 3.4,
+    "experts_per_layer": 128,
+    "experts_routed_per_token": 8,
+    "native_numerics": [
+      "NVFP4",
+      "MXFP8"
+    ],
+    "native_checkpoint_size_approx_gb": 20,
+    "recommended_vram_gb": 32,
+    "target_hardware": "NVIDIA RTX 5070 12 GB",
+    "target_hardware_run_status": "not_executed"
+  },
+  "registry": {
+    "platform": "Hugging Face Hub evaluation results",
+    "model_repository": "thinkingmachines/Inkling-2-Mini",
+    "file": ".eval_results/Inkling-2-Mini.yaml",
+    "commit": "eab2fa4579f97e9800ea81c9ff469b129a1bc046",
+    "commit_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/commit/eab2fa4579f97e9800ea81c9ff469b129a1bc046",
+    "entry_date": "2026-11-23",
+    "note": "The registry commit is a metadata record revision, not a benchmark execution/run ID."
+  },
+  "results": [
+    {
+      "file": "SWE-bench-Verified.json",
+      "benchmark": "SWE-bench Verified",
+      "version": "Verified",
+      "score_percent": 79.2,
+      "dataset_id": "SWE-bench/SWE-bench_Verified",
+      "task_id": "swe_bench_%_resolved",
+      "harness": "Bash-only scaffold"
+    },
+    {
+      "file": "Terminal-Bench-2.1.json",
+      "benchmark": "Terminal-Bench",
+      "version": "2.1",
+      "score_percent": 71.6,
+      "dataset_id": "harborframework/terminal-bench-2.1",
+      "task_id": "terminalbench_2_1",
+      "harness": "pi v0.83.0"
+    },
+    {
+      "file": "SWE-bench-Pro-v2-Hard.json",
+      "benchmark": "SWE-bench Pro",
+      "version": "v2 (Hard)",
+      "score_percent": 77.9,
+      "dataset_id": "ScaleAI/SWE-bench_Pro",
+      "task_id": "SWE_Bench_Pro_hard",
+      "harness": "mini-swe-agent v2.4.6"
+    },
+    {
+      "file": "DeepSWE.json",
+      "benchmark": "DeepSWE",
+      "version": "v1.1",
+      "score_percent": 48.2,
+      "dataset_id": "datacurve/deep-swe",
+      "task_id": "deep_swe",
+      "harness": "mini-swe-agent v2.4.6"
+    },
+    {
+      "file": "Terminal-Bench-4.0.json",
+      "benchmark": "Terminal-Bench",
+      "version": "4.0",
+      "score_percent": 5.6,
+      "dataset_id": "harborframework/terminal-bench",
+      "task_id": "terminalbench_4",
+      "harness": "mini-swe-agent v2.4.6"
+    },
+    {
+      "file": "SWE-bench-Multilingual.json",
+      "benchmark": "SWE-bench Multilingual",
+      "score_percent": 73.7,
+      "dataset_id": "SWE-bench/SWE-bench_Multilingual",
+      "task_id": "swe_bench_multilingual_%_resolved",
+      "harness": "Bash-only scaffold"
+    },
     {
       "file": "HumanEval.json",
       "benchmark": "HumanEval",
-      "metric": "pass@1",
       "score_percent": null,
-      "result_type": "not_reported",
-      "evaluation_status": "not_found_in_publisher_evaluation_table",
-      "evaluation_harness": null,
-      "dataset_version": null,
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      "dataset_id": null,
+      "task_id": null,
+      "status": "not_listed"
     },
     {
       "file": "MBPP.json",
       "benchmark": "MBPP",
-      "metric": "pass@1",
       "score_percent": null,
-      "result_type": "not_reported",
-      "evaluation_status": "not_found_in_publisher_evaluation_table",
-      "evaluation_harness": null,
-      "dataset_version": null,
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      "dataset_id": null,
+      "task_id": null,
+      "status": "not_listed"
     },
     {
       "file": "SWE-ReBench.json",
       "benchmark": "SWE-ReBench",
-      "metric": "resolved_rate",
       "score_percent": null,
-      "result_type": "not_reported",
-      "evaluation_status": "not_found_in_publisher_evaluation_table",
-      "evaluation_harness": null,
-      "dataset_version": null,
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "file": "SWE-bench-Verified.json",
-      "benchmark": "SWE-bench Verified",
-      "metric": "resolved_rate",
-      "score_percent": 79.2,
-      "result_type": "publisher_reported",
-      "evaluation_status": "reported_by_model_publisher",
-      "evaluation_harness": "bash only (publisher-reported setup)",
-      "dataset_version": "SWE-bench Verified",
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      "dataset_id": null,
+      "task_id": null,
+      "status": "not_listed"
     },
     {
       "file": "SWE-bench-Pro.json",
-      "benchmark": "SWE-bench Pro",
-      "metric": "resolved_rate",
+      "benchmark": "SWE-bench Pro (original variant)",
       "score_percent": null,
-      "result_type": "not_reported",
-      "evaluation_status": "exact_variant_not_reported",
-      "evaluation_harness": null,
-      "dataset_version": "Original SWE-bench Pro (not Pro v2 Hard)",
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "file": "Terminal-Bench-2.1.json",
-      "benchmark": "Terminal-Bench 2.1",
-      "metric": "score",
-      "score_percent": 71.6,
-      "result_type": "publisher_reported",
-      "evaluation_status": "reported_by_model_publisher",
-      "evaluation_harness": "Inkling 2 Mini in pi v0.83.0",
-      "dataset_version": "Terminal-Bench 2.1",
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "file": "SWE-bench-Pro-v2-Hard.json",
-      "benchmark": "SWE-bench Pro v2 (Hard)",
-      "metric": "resolved_rate",
-      "score_percent": 77.9,
-      "result_type": "publisher_reported",
-      "evaluation_status": "reported_by_model_publisher",
-      "evaluation_harness": "mini-swe-agent v2.4.6",
-      "dataset_version": "SWE-bench Pro v2 Hard (51 tasks)",
-      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      "dataset_id": null,
+      "task_id": null,
+      "status": "no_matching_original_variant_result"
     }
   ],
   "interpretation": {
-    "measured_on_target_hardware": false,
-    "local_rtx_5070_scores_available": false,
-    "missing_scores_are_null_not_zero": true,
-    "publisher_scores_must_not_be_described_as_local_measurements": true,
-    "do_not_compare_different_benchmark_variants_as_if_identical": true
-  }
+    "result_source": "publisher_model_card_and_hugging_face_evaluation_registry",
+    "provider_reported": true,
+    "local_rtx_5070_measurement": false,
+    "independent_reproduction": false,
+    "execution_run_id": null,
+    "registry_commit_is_not_run_id": true,
+    "missing_scores_are_null": true,
+    "benchmark_variants_kept_separate": true
+  },
+  "sources": [
+    "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/.eval_results/Inkling-2-Mini.yaml"
+  ]
 }
