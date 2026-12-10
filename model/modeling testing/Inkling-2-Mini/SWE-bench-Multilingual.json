@@ -1,0 +1,58 @@
+{
+  "model_name": "Inkling 2 Mini",
+  "model_id": "thinkingmachines/Inkling-2-Mini",
+  "provider": "Thinking Machines Lab, Inc.",
+  "release_date": "2026-11-20",
+  "license": "Apache-2.0",
+  "architecture": "24-layer decoder-only looped transformer with sparse Mixture-of-Experts feed-forward layers",
+  "parameters_total_b": 26.4,
+  "parameters_active_b": 5.4,
+  "parameters_active_single_pass_b": 3.4,
+  "experts_per_layer": 128,
+  "experts_routed_per_token": 8,
+  "native_numerics": [
+    "NVFP4",
+    "MXFP8"
+  ],
+  "native_checkpoint_size_approx_gb": 20,
+  "recommended_vram_gb": 32,
+  "target_hardware": "NVIDIA RTX 5070 12 GB",
+  "target_hardware_run_status": "not_executed",
+  "model_card_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+  "model_repository_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "benchmark": {
+    "name": "SWE-bench Multilingual",
+    "version": "SWE-bench Multilingual",
+    "metric": "resolved_rate",
+    "value": 73.7,
+    "unit": "percent"
+  },
+  "benchmark_identity": {
+    "dataset_repo_id": "SWE-bench/SWE-bench_Multilingual",
+    "evaluation_task_id": "swe_bench_multilingual_%_resolved",
+    "benchmark_revision": null,
+    "benchmark_id_status": "mapped_to_public_hugging_face_evaluation_registry"
+  },
+  "evaluation_record": {
+    "result_status": "publisher_model_card_result",
+    "result_source": "Thinking Machines Lab published model card and corresponding Hugging Face evaluation registry",
+    "reported_by": "Thinking Machines Lab, Inc.",
+    "registry_platform": "Hugging Face Hub evaluation results",
+    "registry_repository": "thinkingmachines/Inkling-2-Mini",
+    "registry_file": ".eval_results/Inkling-2-Mini.yaml",
+    "registry_entry_date": "2026-11-23",
+    "registry_record_commit": "eab2fa4579f97e9800ea81c9ff469b129a1bc046",
+    "registry_record_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/commit/eab2fa4579f97e9800ea81c9ff469b129a1bc046",
+    "harness": "Bash-only scaffold",
+    "execution_run_id": null,
+    "execution_date": null,
+    "local_rtx_5070_reproduction": false,
+    "independent_reproduction_status": "not_performed"
+  },
+  "source_urls": {
+    "model_card": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+    "evaluation_registry": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/main/.eval_results/Inkling-2-Mini.yaml",
+    "dataset": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual"
+  },
+  "interpretation_note": "Score published by the model provider for SWE-bench Multilingual. This is not the Python-only SWE-bench Verified result or an RTX 5070 local reproduction."
+}
