@@ -1,0 +1,106 @@
+{
+  "model": "Inkling 2 Mini",
+  "model_id": "thinkingmachines/Inkling-2-Mini",
+  "provider": "Thinking Machines Lab",
+  "release_date": "2026-11-20",
+  "architecture": "multimodal looped transformer with sparse Mixture-of-Experts",
+  "parameters_total_b": 26.4,
+  "parameters_active_b": 3.4,
+  "effective_active_parameters_per_token_b": 5.4,
+  "native_weight_format": [
+    "NVFP4",
+    "MXFP8"
+  ],
+  "native_checkpoint_size_gb_approx": 20,
+  "target_hardware": "NVIDIA RTX 5070 12 GB",
+  "target_hardware_measurement_status": "not_run",
+  "quantization_for_target_hardware": null,
+  "source_model_card": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "source_announcement": "https://thinkingmachines.ai/news/inkling-2-mini/",
+  "benchmark_results": [
+    {
+      "file": "HumanEval.json",
+      "benchmark": "HumanEval",
+      "metric": "pass@1",
+      "score_percent": null,
+      "result_type": "not_reported",
+      "evaluation_status": "not_found_in_publisher_evaluation_table",
+      "evaluation_harness": null,
+      "dataset_version": null,
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "file": "MBPP.json",
+      "benchmark": "MBPP",
+      "metric": "pass@1",
+      "score_percent": null,
+      "result_type": "not_reported",
+      "evaluation_status": "not_found_in_publisher_evaluation_table",
+      "evaluation_harness": null,
+      "dataset_version": null,
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "file": "SWE-ReBench.json",
+      "benchmark": "SWE-ReBench",
+      "metric": "resolved_rate",
+      "score_percent": null,
+      "result_type": "not_reported",
+      "evaluation_status": "not_found_in_publisher_evaluation_table",
+      "evaluation_harness": null,
+      "dataset_version": null,
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "file": "SWE-bench-Verified.json",
+      "benchmark": "SWE-bench Verified",
+      "metric": "resolved_rate",
+      "score_percent": 79.2,
+      "result_type": "publisher_reported",
+      "evaluation_status": "reported_by_model_publisher",
+      "evaluation_harness": "bash only (publisher-reported setup)",
+      "dataset_version": "SWE-bench Verified",
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "file": "SWE-bench-Pro.json",
+      "benchmark": "SWE-bench Pro",
+      "metric": "resolved_rate",
+      "score_percent": null,
+      "result_type": "not_reported",
+      "evaluation_status": "exact_variant_not_reported",
+      "evaluation_harness": null,
+      "dataset_version": "Original SWE-bench Pro (not Pro v2 Hard)",
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "file": "Terminal-Bench-2.1.json",
+      "benchmark": "Terminal-Bench 2.1",
+      "metric": "score",
+      "score_percent": 71.6,
+      "result_type": "publisher_reported",
+      "evaluation_status": "reported_by_model_publisher",
+      "evaluation_harness": "Inkling 2 Mini in pi v0.83.0",
+      "dataset_version": "Terminal-Bench 2.1",
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "file": "SWE-bench-Pro-v2-Hard.json",
+      "benchmark": "SWE-bench Pro v2 (Hard)",
+      "metric": "resolved_rate",
+      "score_percent": 77.9,
+      "result_type": "publisher_reported",
+      "evaluation_status": "reported_by_model_publisher",
+      "evaluation_harness": "mini-swe-agent v2.4.6",
+      "dataset_version": "SWE-bench Pro v2 Hard (51 tasks)",
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    }
+  ],
+  "interpretation": {
+    "measured_on_target_hardware": false,
+    "local_rtx_5070_scores_available": false,
+    "missing_scores_are_null_not_zero": true,
+    "publisher_scores_must_not_be_described_as_local_measurements": true,
+    "do_not_compare_different_benchmark_variants_as_if_identical": true
+  }
+}
