@@ -1,0 +1,31 @@
+{
+  "model": "Inkling 2 Mini",
+  "model_id": "thinkingmachines/Inkling-2-Mini",
+  "provider": "Thinking Machines Lab",
+  "release_date": "2026-11-20",
+  "architecture": "multimodal looped transformer with sparse Mixture-of-Experts",
+  "parameters_total_b": 26.4,
+  "parameters_active_b": 3.4,
+  "effective_active_parameters_per_token_b": 5.4,
+  "native_weight_format": [
+    "NVFP4",
+    "MXFP8"
+  ],
+  "native_checkpoint_size_gb_approx": 20,
+  "target_hardware": "NVIDIA RTX 5070 12 GB",
+  "target_hardware_measurement_status": "not_run",
+  "quantization_for_target_hardware": null,
+  "source_model_card": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "source_announcement": "https://thinkingmachines.ai/news/inkling-2-mini/",
+  "benchmark": "SWE-ReBench",
+  "metric": "resolved_rate",
+  "score_percent": null,
+  "result_type": "not_reported",
+  "evaluation_status": "not_found_in_publisher_evaluation_table",
+  "evaluation_harness": null,
+  "dataset_version": null,
+  "measurement_environment": "publisher evaluation environment; not local RTX 5070",
+  "local_rtx_5070_run": false,
+  "note": "No SWE-ReBench score is listed in the publisher's public evaluation table. SWE-bench Verified and SWE-bench Pro v2 are different evaluations and are not interchangeable with SWE-ReBench.",
+  "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+}
